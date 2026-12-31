@@ -184,9 +184,9 @@ export default function TimedChoicesGame({ title, storageKey, prompts }: TimedCh
       <h1 className="text-2xl font-bold text-slate-900">{title}</h1>
       <p className="mt-1 text-sm text-slate-600">One little question at a time.</p>
 
-      <div className="mt-4 grid grid-cols-3 gap-3 text-center text-sm">
+      <div className="mt-4 grid grid-cols-3 gap-2 text-center text-sm sm:gap-3">
         <div className="rounded-lg bg-slate-100 p-2">{settings.ageTier === "1-2" || settings.timeLimitSec === 0 ? "No timer" : `Timer: ${secondsLeft}s`}</div>
-        <div className="rounded-lg bg-slate-100 p-2">Question {Math.min(index + 1, sessionPrompts.length)} of {sessionPrompts.length}</div>
+        <div className="rounded-lg bg-slate-100 p-2">{Math.min(index + 1, sessionPrompts.length)} of {sessionPrompts.length}</div>
         <div className="rounded-lg bg-slate-100 p-2">Streak: {streak}</div>
       </div>
 

@@ -19,7 +19,8 @@ export function countingRound(age: AgeTier, size: number, random = Math.random):
   }
   return shuffle(pool, random).slice(0, Math.max(1, Math.min(10, size))).map(item => {
     const range = age === "8-10" ? 12 : max;
-    const others = shuffle(Array.from({ length: range + 1 }, (_, i) => i).filter(n => n !== item.answer), random).slice(0, 2);
+    // Keep distractors in the counting range. Zero is a confusing choice when every round has flowers to count.
+    const others = shuffle(Array.from({ length: range }, (_, i) => i + 1).filter(n => n !== item.answer), random).slice(0, 2);
     return { ...item, choices: shuffle([item.answer, ...others], random) };
   });
 }

@@ -131,12 +131,12 @@ export default function ParentPage() {
             <span className="text-xs font-normal text-slate-500">Ages 1–2 always play without a timer.</span>
           </label>
 
-          <label className="flex items-center gap-3 self-end rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700">
+          <label className="flex min-h-12 items-center gap-3 self-end rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700">
             <input
               type="checkbox"
               checked={settings.christianPacks}
               onChange={(e) => update("christianPacks", e.target.checked)}
-              className="size-4"
+              className="size-5"
             />
             Include Bible story questions
           </label>

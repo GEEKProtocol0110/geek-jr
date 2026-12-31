@@ -181,9 +181,9 @@ export default function ReadingPath() {
       <p className="mt-3 text-sm text-slate-700">A human model matters for isolated sounds. This path uses parent modeling; the device voice does not teach phonemes. Oxford Owl’s recorded guide demonstrates pure sounds and blending in a British accent. Use your family’s natural pronunciation, especially for vowels.</p>
       <a href="https://home.oxfordowl.co.uk/phonics-videos/" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block min-h-11 font-bold text-teal-800 underline">Oxford Owl: teacher pronunciation videos ↗</a>
       <p className="mt-2 text-xs text-slate-600">For parents; opens another website. No external video loads here. The recordings are not hosted by Geek Jr.</p>
-      <p className="mt-3 text-sm text-slate-700">These eight original lessons cover common single-letter sounds and five short vowels, then blending, spelling, and short connected text. Continue afterward with a full sequence for digraphs, vowel spellings, longer words, fluent reading, and comprehension. Share richer books aloud throughout.</p>
+      <p className="mt-3 text-sm text-slate-700">These fourteen original lessons start with common single-letter sounds and five short vowels, then review blending, spelling, and short connected text. Continue afterward with a full sequence for digraphs, vowel spellings, longer words, fluent reading, and comprehension. Share richer books aloud throughout.</p>
       <p className="mt-3 text-sm text-slate-700">The <a className="underline" href="https://ies.ed.gov/ncee/wwc/PracticeGuide/21" target="_blank" rel="noopener noreferrer">IES foundational reading guide ↗</a> supports linking sounds to letters, decoding and writing, and connected text for kindergarten–grade 3. It is not evidence for teaching independent reading at age one, and Geek Jr’s lessons have not been evaluated in a trial.</p>
     </details>
-    <Link href="/parent/#reading-observations" className="mt-4 inline-block min-h-11 text-sm font-bold text-teal-800 underline">View reading observations ↗</Link>
+    <Link href="/parent/#reading-observations" className="mt-4 inline-flex min-h-12 items-center text-sm font-bold text-teal-800 underline">View reading observations ↗</Link>
   </section>;
 }

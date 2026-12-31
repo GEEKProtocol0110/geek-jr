@@ -108,14 +108,14 @@
     "id": "food-apple",
     "word": "APPLE",
     "category": "Food",
-    "prompt": "Take a bite pretend.",
+    "prompt": "Pretend to take a bite.",
     "soundHint": "Aaa-pple"
   },
   {
     "id": "food-egg",
     "word": "EGG",
     "category": "Food",
-    "prompt": "Crack an EGG motion.",
+    "prompt": "Pretend to crack an EGG.",
     "soundHint": "Ehhhhg"
   },
   {

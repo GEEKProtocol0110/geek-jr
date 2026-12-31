@@ -24,7 +24,7 @@ export default function PrivacyPage() {
         <p className="mt-2">This browser&apos;s local storage keeps up to eight learner nicknames, age ranges, grown-up preferences, card practice, game totals, and the word and reading observations you record. Nothing is sent to Geek Protocol. Clearing this site&apos;s data in your browser removes it.</p>
 
         <h2 className="text-xl font-bold mt-8">Backups you download</h2>
-        <p className="mt-2">The <Link href="/parent">For grown-ups</Link> page can download a backup file. It is created on your device and is never uploaded. Importing a backup also happens only on your device. Keep backup files private.</p>
+        <p className="mt-2">The <Link href="/parent" className="inline-flex min-h-12 items-center font-bold text-teal-800 underline">For grown-ups</Link> page can download a backup file. It is created on your device and is never uploaded. Importing a backup also happens only on your device. Keep backup files private.</p>
 
         <h2 className="text-xl font-bold mt-8">Microphone, speech and video</h2>
         <p className="mt-2">Geek Jr never uses the microphone, makes recordings or scores speech. Read-aloud uses your device&apos;s own built-in voices. No third-party video is embedded.</p>

@@ -100,7 +100,7 @@ export default function CardPlayer({ ageTier, sessionSize }: CardPlayerProps) {
         )}
         <p className="text-xl font-semibold text-teal-950">{current.question}</p>
         {showAnswer && <p className="mt-3 text-lg text-teal-800">{current.answer}</p>}
-        <button type="button" onClick={hearWord} className="mt-4 rounded-lg bg-white px-5 py-3 font-bold text-teal-900 ring-1 ring-teal-200 hover:bg-teal-100"><AudioIcon /> Hear the word</button>
+        <button type="button" onClick={hearWord} className="mt-4 rounded-lg bg-white px-5 py-3 font-bold text-teal-900 ring-1 ring-teal-200 hover:bg-teal-100"><AudioIcon /> {current.visual ? "Hear the word" : "Hear the answer"}</button>
       </div>
 
       {ageTier === "1-2" && <p className="mt-4 text-sm text-slate-600">Grown-up tip: Point to the picture and say the word together.</p>}
