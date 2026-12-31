@@ -156,7 +156,7 @@ export default function MemoryGame() {
       <h1 className="text-2xl font-bold text-slate-900">Memory Match</h1>
       <label className="mt-4 block font-semibold text-slate-800">Match pictures or numbers <select className="mt-2 block min-h-12 rounded-lg border-2 border-teal-700 p-2" value={mode} onChange={event => { const value = event.target.value as "pictures" | "numbers"; setMode(value); playAgain(value); }}><option value="pictures">Picture pairs</option><option value="numbers">Dots & number pairs</option></select></label>
       {mode === "numbers" && <p className="mt-3 rounded-xl bg-amber-50 p-3 text-slate-800">Count the dots. Find the card with that number. A dot card and a number card belong together.</p>}
-      <p className="mt-2 text-slate-600">{settings.ageTier === "1-2" ? "Look together. Tap two pictures that are the same. All pictures stay visible." : "Flip two cards. Find every matching pair."}</p>
+      <p className="mt-2 text-slate-600">{settings.ageTier === "1-2" ? (mode === "numbers" ? "Look together. Tap a dot card and the matching number. All cards stay visible." : "Look together. Tap two pictures that are the same. All pictures stay visible.") : mode === "numbers" ? "Flip two cards. Match each dot card with its number." : "Flip two cards. Find every matching pair."}</p>
       <div className="mt-4 flex flex-wrap gap-3 text-sm text-slate-700">
         <span className="rounded-lg bg-slate-100 px-3 py-2">Pairs: {matched.length}/{tiles.length / 2}</span>
         <span className="rounded-lg bg-slate-100 px-3 py-2">{settings.ageTier === "1-2" || settings.timeLimitSec === 0 ? "Take your time" : `Time: ${secondsLeft}s`}</span>

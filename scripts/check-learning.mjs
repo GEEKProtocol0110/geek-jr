@@ -128,7 +128,7 @@ for (const age of ['1-2', '3-4', '5-7', '8-10']) for (let run = 0; run < 20; run
   for (const q of round) {
     assert.equal(q.answer, q.operation === 'add' ? q.left + q.right : q.operation === 'take' ? q.left - q.right : q.left);
     assert.equal(q.choices.length, 3); assert.equal(new Set(q.choices).size, 3); assert.ok(q.choices.includes(q.answer));
-    assert.ok(q.choices.every(n => Number.isInteger(n) && n >= 0));
+    assert.ok(q.choices.every(n => Number.isInteger(n) && n >= 1), 'Counting choices stay positive');
     if (age !== '8-10') assert.equal(q.operation, 'count');
     if (age === '1-2') assert.ok(q.left <= 3);
     if (age === '3-4') assert.ok(q.left <= 5);

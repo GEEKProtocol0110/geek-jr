@@ -17,7 +17,8 @@ p { text-wrap:pretty; }
 .skip-link:focus { top:12px; }
 .site-header { background:#fffcf7; border-bottom:1px solid var(--line); }
 .site-header-inner { max-width:1120px; margin:auto; min-height:80px; padding:14px 28px; display:flex; justify-content:space-between; align-items:center; gap:24px; }
-.site-brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+.site-brand { display:flex; align-items:center; gap:12px; min-height:48px; text-decoration:none; }
+.learner-badge a { min-height:44px; display:inline-flex; align-items:center; justify-content:center; font-weight:700; text-decoration:none; }
 .brand-icon { border:1px solid #d7e3dc; border-radius:12px; }
 .brand-wordmark { color:#173d3a; font-size:21px; line-height:1; font-weight:900; letter-spacing:-.05em; }
 .brand-wordmark>span { color:#147969; margin-left:4px; }
